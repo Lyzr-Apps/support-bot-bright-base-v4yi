@@ -1,0 +1,15 @@
+{
+  "agent_name": "Support Coordinator",
+  "agent_type": "manager",
+  "agent_id": "699d5149297c32c1e1fbc997",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "message": "string - The response message to display to the customer",
+    "resolved": "boolean - Whether the customer query was resolved",
+    "escalated": "boolean - Whether the issue was escalated to human support",
+    "ticket_id": "string - Ticket reference number if escalated, empty string otherwise",
+    "category": "string - The category of the query",
+    "suggested_actions": "array of strings - Suggested follow-up actions or questions"
+  }
+}

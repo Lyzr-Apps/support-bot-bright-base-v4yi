@@ -1,0 +1,28 @@
+{
+  "agent_name": "Support Coordinator",
+  "agent_id": "699d5149297c32c1e1fbc997",
+  "description": "Coordinates the support workflow -- routes customer queries to the FAQ agent first, tracks failed resolution attempts, and escalates to the ticketing agent after the configured failure threshold is reached. Aggregates responses back to the user.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "resolved": "boolean",
+    "escalated": "boolean",
+    "ticket_id": "string",
+    "category": "string",
+    "suggested_actions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "message": "The response message to display to the customer",
+    "resolved": false,
+    "escalated": false,
+    "ticket_id": "Ticket reference number if escalated, empty string otherwise",
+    "category": "The category of the query",
+    "suggested_actions": [
+      "sample string"
+    ]
+  }
+}

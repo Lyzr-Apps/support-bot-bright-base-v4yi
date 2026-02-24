@@ -1,0 +1,16 @@
+{
+  "agent_name": "Escalation Agent",
+  "agent_type": "sub-agent",
+  "agent_id": "699d51331e682554830d1129",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "ticket_id": "string - Unique ticket reference number",
+    "issue_summary": "string - Concise summary of the unresolved issue",
+    "priority": "string - Ticket priority",
+    "category": "string - Issue category",
+    "estimated_response_time": "string - Estimated time for human agent response",
+    "confirmation_message": "string - Customer-facing confirmation message",
+    "conversation_summary": "string - Summary for the human agent"
+  }
+}

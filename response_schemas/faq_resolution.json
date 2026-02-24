@@ -1,0 +1,16 @@
+{
+  "agent_name": "FAQ Resolution Agent",
+  "agent_type": "sub-agent",
+  "agent_id": "699d5133781697ffbc75a5d2",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "699d5112e9e49857cb797ede",
+  "schema": {
+    "resolved": "boolean - Whether the query was successfully resolved",
+    "answer": "string - The answer to the customer query",
+    "category": "string - The category of the query",
+    "confidence": "string - Confidence level: high, medium, or low",
+    "suggested_followups": "array of strings - Suggested follow-up questions"
+  }
+}

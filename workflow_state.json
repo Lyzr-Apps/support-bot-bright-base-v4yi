@@ -1,0 +1,24 @@
+{
+  "agents": {
+    "support_coordinator": {
+      "agent_id": "699d5149297c32c1e1fbc997",
+      "type": "manager"
+    },
+    "faq_resolution": {
+      "agent_id": "699d5133781697ffbc75a5d2",
+      "type": "sub-agent",
+      "has_knowledge_base": true,
+      "rag_id": "699d5112e9e49857cb797ede"
+    },
+    "escalation": {
+      "agent_id": "699d51331e682554830d1129",
+      "type": "sub-agent"
+    }
+  },
+  "knowledge_bases": {
+    "faq_kb": {
+      "rag_id": "699d5112e9e49857cb797ede",
+      "rag_name": "supporthubfaqknowledgebaseb6vc"
+    }
+  }
+}

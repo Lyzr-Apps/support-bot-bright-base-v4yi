@@ -1,0 +1,43 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Customer Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Support Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "699d5149297c32c1e1fbc997"
+    },
+    {
+      "id": "faq_agent",
+      "type": "Agent",
+      "label": "FAQ Resolution Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699d5133781697ffbc75a5d2"
+    },
+    {
+      "id": "escalation_agent",
+      "type": "Agent",
+      "label": "Escalation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699d51331e682554830d1129"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "faq_agent" },
+    { "source": "manager_agent", "target": "escalation_agent" },
+    { "source": "manager_agent", "target": "output_node" }
+  ]
+}
